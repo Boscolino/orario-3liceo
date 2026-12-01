@@ -15,7 +15,7 @@ interface SiteEntry {
   occurrenceId: string;
   baselineStatus?: string | null;
   isVariation?: boolean | null;
-  substitutions?: unknown[] | null;
+  substitutions?: Array<{ replacedTeachers?: Array<{ name?: string }> | null }> | null;
 }
 
 /** "Marica Ottavia Rizzo" -> "rizzo" (accenti rimossi, minuscolo). */
@@ -46,6 +46,13 @@ export function normalizeEntry(e: SiteEntry): RawEntry {
     baselineStatus: (e.baselineStatus ?? "base").trim() || "base",
     isVariation: Boolean(e.isVariation),
     hasSubstitution: Array.isArray(e.substitutions) && e.substitutions.length > 0,
+    replacedTeachers: [
+      ...new Set(
+        (e.substitutions ?? []).flatMap((s) =>
+          (s?.replacedTeachers ?? []).map((t) => (t?.name ?? "").trim()).filter(Boolean),
+        ),
+      ),
+    ],
   };
 }
 
@@ -106,6 +113,7 @@ export function mergeEntries(entries: RawEntry[]): Lesson[] {
       baselineStatus: g.some((e) => e.baselineStatus === "modified") ? "modified" : "base",
       isVariation: g.some((e) => e.isVariation),
       hasSubstitution: g.some((e) => e.hasSubstitution),
+      replacedTeachers: [...new Set(g.flatMap((e) => e.replacedTeachers))],
       isFirstOfDay,
     });
   }

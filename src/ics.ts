@@ -12,6 +12,15 @@ import { verificaOverride } from "./verifiche.ts";
 import { holidayMarkerVEvents } from "./holidays.ts";
 
 const ICS_PATH = join(process.cwd(), "docs", "scuola.ics");
+// Le ore con una sostituzione vanno in un feed a parte, colorato di giallo:
+// Calendario Apple non colora i singoli eventi di un calendario sottoscritto.
+const SUB_ICS_PATH = join(process.cwd(), "docs", "sostituzioni.ics");
+
+export type Feed = "scuola" | "sostituzioni";
+
+function inFeed(l: Lesson, feed: Feed): boolean {
+  return feed === "sostituzioni" ? l.hasSubstitution : !l.hasSubstitution;
+}
 
 // Blocco VTIMEZONE per Europe/Rome (CET/CEST). Sufficiente per i client comuni.
 const VTIMEZONE = [
@@ -97,6 +106,7 @@ function description(l: Lesson): string {
   else if (l.baselineStatus === "modified") marks.push("orario modificato per questa settimana");
   if (l.hasSubstitution) marks.push("con supplenza");
   if (marks.length) rows.push(`⚠️ ${marks.join("; ")}`);
+  if (l.replacedTeachers?.length) rows.push(`🔄 Sostituisce: ${l.replacedTeachers.join(", ")}`);
   return rows.join("\n");
 }
 
@@ -106,7 +116,7 @@ export interface IcsResult {
   content: string;
 }
 
-export function buildIcs(state: StoredState): IcsResult {
+export function buildIcs(state: StoredState, feed: Feed = "scuola"): IcsResult {
   // DTSTAMP deterministico: la data di pubblicazione più recente tra le
   // settimane note (fallback: epoch). Così l'.ics cambia SOLO quando cambia
   // l'orario o il generatore — niente commit inutili a ogni run.
@@ -121,14 +131,23 @@ export function buildIcs(state: StoredState): IcsResult {
     "PRODID:-//orario-3liceo//sync//IT",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
-    `X-WR-CALNAME:${esc(config.calendarName + " – " + config.className)}`,
-    `X-WR-TIMEZONE:${config.timezone}`,
-    `X-WR-CALDESC:${esc("Orario " + config.className + " · sincronizzato da orario-3liceo")}`,
+    ...(feed === "sostituzioni"
+      ? [
+          `X-WR-CALNAME:${esc("🔄 Sostituzioni – " + config.className)}`,
+          `X-WR-TIMEZONE:${config.timezone}`,
+          `X-WR-CALDESC:${esc("Ore con sostituzione · " + config.className + " · sincronizzato da orario-3liceo")}`,
+        ]
+      : [
+          `X-WR-CALNAME:${esc(config.calendarName + " – " + config.className)}`,
+          `X-WR-TIMEZONE:${config.timezone}`,
+          `X-WR-CALDESC:${esc("Orario " + config.className + " · sincronizzato da orario-3liceo")}`,
+        ]),
     "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
     "X-PUBLISHED-TTL:PT1H",
-    // arancione "scuola" (Apple Calendar lo legge alla prima iscrizione)
-    "COLOR:orange",
-    "X-APPLE-CALENDAR-COLOR:#FF9500",
+    // arancione "scuola", giallo per le sostituzioni (Apple Calendar lo legge alla prima iscrizione)
+    ...(feed === "sostituzioni"
+      ? ["COLOR:yellow", "X-APPLE-CALENDAR-COLOR:#FFCC00"]
+      : ["COLOR:orange", "X-APPLE-CALENDAR-COLOR:#FF9500"]),
     ...VTIMEZONE,
   ];
 
@@ -138,6 +157,7 @@ export function buildIcs(state: StoredState): IcsResult {
     const seq = w.publication?.version ?? 0;
     const stamp = w.publication ? dtUtc(w.publication.publishedAt) : now;
     for (const l of w.lessons) {
+      if (!inFeed(l, feed)) continue;
       count++;
       lines.push(
         "BEGIN:VEVENT",
@@ -156,16 +176,19 @@ export function buildIcs(state: StoredState): IcsResult {
       lines.push("END:VEVENT");
     }
   }
-  lines.push(...holidayMarkerVEvents(esc, now));
+  if (feed === "scuola") lines.push(...holidayMarkerVEvents(esc, now));
   lines.push("END:VCALENDAR");
 
   const content = lines.map(fold).join("\r\n") + "\r\n";
-  return { path: ICS_PATH, eventCount: count, content };
+  return { path: feed === "sostituzioni" ? SUB_ICS_PATH : ICS_PATH, eventCount: count, content };
 }
 
+/** Scrive entrambi i feed; restituisce quello principale. */
 export function writeIcs(state: StoredState): IcsResult {
-  const res = buildIcs(state);
-  mkdirSync(dirname(res.path), { recursive: true });
-  writeFileSync(res.path, res.content, "utf8");
-  return res;
+  const results = (["scuola", "sostituzioni"] as const).map((feed) => buildIcs(state, feed));
+  for (const res of results) {
+    mkdirSync(dirname(res.path), { recursive: true });
+    writeFileSync(res.path, res.content, "utf8");
+  }
+  return results[0];
 }

@@ -15,6 +15,7 @@ export interface RawEntry {
   baselineStatus: string; // "base" | "modified"
   isVariation: boolean;
   hasSubstitution: boolean;
+  replacedTeachers: string[]; // docenti sostituiti (nomi completi), vuoto se nessuna sostituzione
 }
 
 /** Una lezione "visibile": blocchi adiacenti con stesso docente/aula/tipo uniti. */
@@ -36,6 +37,7 @@ export interface Lesson {
   baselineStatus: string; // "modified" se almeno un blocco è modified
   isVariation: boolean; // true se almeno un blocco è variazione
   hasSubstitution: boolean;
+  replacedTeachers?: string[]; // docenti sostituiti; assente negli stati salvati prima di questa modifica
 }
 
 export interface Publication {
