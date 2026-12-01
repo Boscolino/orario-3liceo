@@ -144,10 +144,10 @@ export function buildIcs(state: StoredState, feed: Feed = "scuola"): IcsResult {
         ]),
     "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
     "X-PUBLISHED-TTL:PT1H",
-    // arancione "scuola", giallo per le sostituzioni (Apple Calendar lo legge alla prima iscrizione)
+    // verde "scuola", giallo per le sostituzioni (Apple Calendar lo legge alla prima iscrizione)
     ...(feed === "sostituzioni"
       ? ["COLOR:yellow", "X-APPLE-CALENDAR-COLOR:#FFCC00"]
-      : ["COLOR:orange", "X-APPLE-CALENDAR-COLOR:#FF9500"]),
+      : ["COLOR:green", "X-APPLE-CALENDAR-COLOR:#34C759"]),
     ...VTIMEZONE,
   ];
 
