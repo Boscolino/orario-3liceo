@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-01T07:31:29.568Z",
+  "updatedAt": "2026-12-02T05:01:15.286Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -7025,9 +7025,9 @@
     "2026-12-21": {
       "weekStart": "2026-12-21",
       "publication": {
-        "id": "6f492a37-0ca2-4d95-84ca-d70fe455c4ce",
-        "version": 2,
-        "publishedAt": "2026-11-26T19:56:56.639Z",
+        "id": "c2054b4b-40df-4a1d-9e84-74edff699ba6",
+        "version": 3,
+        "publishedAt": "2026-12-01T14:12:15.656Z",
         "weekStart": "2026-12-21"
       },
       "lessons": [
@@ -7305,9 +7305,9 @@
           "uid": "a7a01b32-cdea-41a1-befd-056619a43a66",
           "date": "2026-12-23",
           "startMinute": 605,
-          "endMinute": 705,
+          "endMinute": 690,
           "start": "10:05",
-          "end": "11:45",
+          "end": "11:30",
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
@@ -7322,8 +7322,8 @@
             "a7a01b32-cdea-41a1-befd-056619a43a66",
             "4e538b9c-c91c-43e5-99e0-cf8677413697"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
+          "baselineStatus": "modified",
+          "isVariation": true,
           "hasSubstitution": false,
           "replacedTeachers": [],
           "isFirstOfDay": false
@@ -7332,7 +7332,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-01",
-    "kind": "none"
+    "date": "2026-12-02",
+    "kind": "changes"
   }
 }
