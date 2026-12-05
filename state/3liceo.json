@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-04T05:07:45.601Z",
+  "updatedAt": "2026-12-05T05:01:08.038Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -5577,9 +5577,9 @@
     "2026-11-30": {
       "weekStart": "2026-11-30",
       "publication": {
-        "id": "1ae1ed84-047b-407d-9f12-a33f03500c6b",
-        "version": 6,
-        "publishedAt": "2026-11-30T09:37:12.385Z",
+        "id": "d4c473ad-284c-4689-8801-e668f500d55e",
+        "version": 7,
+        "publishedAt": "2026-12-04T11:27:40.091Z",
         "weekStart": "2026-11-30"
       },
       "lessons": [
@@ -6137,9 +6137,9 @@
     "2026-12-07": {
       "weekStart": "2026-12-07",
       "publication": {
-        "id": "f20f41ef-de40-4a97-8c43-31999fad12c0",
-        "version": 2,
-        "publishedAt": "2026-11-27T07:48:35.165Z",
+        "id": "ad6f9e6c-97c2-45ba-b46f-d1d31566b0a7",
+        "version": 3,
+        "publishedAt": "2026-12-04T11:27:15.333Z",
         "weekStart": "2026-12-07"
       },
       "lessons": [
@@ -6153,20 +6153,22 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Gualtiero Giovanazzi"
+            "Claudia Vecchiato"
           ],
           "teacherKeys": [
-            "giovanazzi"
+            "vecchiato"
           ],
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
             "e7740e84-cbcf-4da0-b618-7a909ebe758c"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "baselineStatus": "modified",
+          "isVariation": true,
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Gualtiero Giovanazzi"
+          ],
           "isFirstOfDay": true
         },
         {
@@ -6179,20 +6181,22 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Claudia Vecchiato"
+            "Gualtiero Giovanazzi"
           ],
           "teacherKeys": [
-            "vecchiato"
+            "giovanazzi"
           ],
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
             "fba98546-3e38-4b51-b40e-4b159eeaa6fd"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "baselineStatus": "modified",
+          "isVariation": true,
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Claudia Vecchiato"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -6348,13 +6352,13 @@
             "delugan"
           ],
           "room": "3LSA",
-          "notes": null,
+          "notes": "Buongiorno straordinario ad inizio lezione",
           "occurrenceIds": [
             "37dc003b-adac-488b-84a5-e41726467e2f",
             "925604a6-c4fb-41f5-b524-2904b3a8b675"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
+          "baselineStatus": "modified",
+          "isVariation": true,
           "hasSubstitution": false,
           "replacedTeachers": [],
           "isFirstOfDay": false
@@ -7332,7 +7336,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-04",
-    "kind": "none"
+    "date": "2026-12-05",
+    "kind": "changes"
   }
 }

@@ -144,10 +144,10 @@
     "fetchedAt": "2026-11-29T05:01:06.423Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-11-30/classi/3liceo?giorno=2026-11-30&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:37.971Z"
+    "fetchedAt": "2026-12-05T05:01:00.184Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-07/classi/3liceo?giorno=2026-12-07&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:40.107Z"
+    "fetchedAt": "2026-12-05T05:01:02.327Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/8e3e256c-d7e0-4b81-939e-72af49619ff9/json?class=3liceo": {
     "fetchedAt": "2026-10-05T04:01:00.205Z"
@@ -279,10 +279,10 @@
     "fetchedAt": "2026-11-25T05:01:04.781Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-14/classi/3liceo?giorno=2026-12-14&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:41.950Z"
+    "fetchedAt": "2026-12-05T05:01:04.254Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-21/classi/3liceo?giorno=2026-12-21&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:43.835Z"
+    "fetchedAt": "2026-12-05T05:01:06.136Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/2c1122b1-6511-47b4-bfa3-60e18b1a4e01/json?class=3liceo": {
     "fetchedAt": "2026-11-25T05:01:02.697Z"
@@ -306,13 +306,13 @@
     "fetchedAt": "2026-12-01T07:31:29.205Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-04/classi/3liceo?giorno=2027-01-04&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:45.367Z"
+    "fetchedAt": "2026-12-05T05:01:07.678Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-11/classi/3liceo?giorno=2027-01-11&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:45.480Z"
+    "fetchedAt": "2026-12-05T05:01:07.787Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-18/classi/3liceo?giorno=2027-01-18&scuola=media": {
-    "fetchedAt": "2026-12-04T05:07:45.592Z"
+    "fetchedAt": "2026-12-05T05:01:07.907Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/d91dda3e-82dc-4017-be0f-666a22f7e42c/json?class=3liceo": {
     "fetchedAt": "2026-11-29T05:01:10.505Z"
@@ -321,7 +321,7 @@
     "fetchedAt": "2026-12-04T05:07:41.521Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/b653b7b3-f3bc-4e64-9d9d-97075b7ebd92/json?class=3liceo": {
-    "fetchedAt": "2026-12-04T05:07:43.390Z"
+    "fetchedAt": "2026-12-05T05:01:05.707Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/ba7387a0-278d-4025-a87c-007a7863e872/json?class=3liceo": {
     "fetchedAt": "2026-11-30T05:01:05.688Z"
@@ -330,6 +330,12 @@
     "fetchedAt": "2026-12-04T05:07:39.427Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/c2054b4b-40df-4a1d-9e84-74edff699ba6/json?class=3liceo": {
-    "fetchedAt": "2026-12-04T05:07:45.253Z"
+    "fetchedAt": "2026-12-05T05:01:07.560Z"
+  },
+  "https://orario.rainerum.delugan.net/api/publications/d4c473ad-284c-4689-8801-e668f500d55e/json?class=3liceo": {
+    "fetchedAt": "2026-12-05T05:01:01.667Z"
+  },
+  "https://orario.rainerum.delugan.net/api/publications/ad6f9e6c-97c2-45ba-b46f-d1d31566b0a7/json?class=3liceo": {
+    "fetchedAt": "2026-12-05T05:01:03.764Z"
   }
 }
