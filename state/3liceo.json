@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-08T15:43:34.322Z",
+  "updatedAt": "2026-12-09T05:01:09.904Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -7336,7 +7336,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "kind": "none"
   }
 }
