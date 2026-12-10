@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-09T17:49:55.630Z",
+  "updatedAt": "2026-12-10T05:01:10.579Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6137,9 +6137,9 @@
     "2026-12-07": {
       "weekStart": "2026-12-07",
       "publication": {
-        "id": "ad6f9e6c-97c2-45ba-b46f-d1d31566b0a7",
-        "version": 3,
-        "publishedAt": "2026-12-04T11:27:15.333Z",
+        "id": "7bd8c709-975b-4acd-9d95-f2d4b05a791e",
+        "version": 4,
+        "publishedAt": "2026-12-09T23:59:10.463Z",
         "weekStart": "2026-12-07"
       },
       "lessons": [
@@ -6164,7 +6164,7 @@
             "e7740e84-cbcf-4da0-b618-7a909ebe758c"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Gualtiero Giovanazzi"
@@ -6192,7 +6192,7 @@
             "fba98546-3e38-4b51-b40e-4b159eeaa6fd"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Claudia Vecchiato"
@@ -6358,7 +6358,7 @@
             "925604a6-c4fb-41f5-b524-2904b3a8b675"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": false,
           "replacedTeachers": [],
           "isFirstOfDay": false
@@ -7336,7 +7336,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "kind": "none"
   }
 }
