@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-11T05:01:16.635Z",
+  "updatedAt": "2026-12-11T20:44:26.526Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6137,9 +6137,9 @@
     "2026-12-07": {
       "weekStart": "2026-12-07",
       "publication": {
-        "id": "7bd8c709-975b-4acd-9d95-f2d4b05a791e",
-        "version": 4,
-        "publishedAt": "2026-12-09T23:59:10.463Z",
+        "id": "8d2b0828-45d2-453a-abd5-a8fdc5e0b59f",
+        "version": 5,
+        "publishedAt": "2026-12-11T14:43:28.685Z",
         "weekStart": "2026-12-07"
       },
       "lessons": [
@@ -6476,9 +6476,9 @@
     "2026-12-14": {
       "weekStart": "2026-12-14",
       "publication": {
-        "id": "b653b7b3-f3bc-4e64-9d9d-97075b7ebd92",
-        "version": 2,
-        "publishedAt": "2026-11-27T07:48:35.945Z",
+        "id": "9c226c23-a416-48f9-a24c-d2d200d592af",
+        "version": 7,
+        "publishedAt": "2026-12-11T17:50:43.617Z",
         "weekStart": "2026-12-14"
       },
       "lessons": [
@@ -6525,12 +6525,12 @@
             "rizzo"
           ],
           "room": "3LSA",
-          "notes": null,
+          "notes": "Teatro in inglese",
           "occurrenceIds": [
             "d33b8360-15fe-46ea-b2e4-b851fd488283",
             "0f4eefb9-8c30-48a8-9eae-968cbc25f6ef"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
           "hasSubstitution": false,
           "replacedTeachers": [],
@@ -6552,12 +6552,12 @@
             "modonese"
           ],
           "room": "3LSA",
-          "notes": null,
+          "notes": "Teatro in inglese",
           "occurrenceIds": [
             "01006414-0571-4dbc-8733-70fe68df9492",
             "35fb4111-3820-43e9-9d52-914c5cf2141d"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
           "hasSubstitution": false,
           "replacedTeachers": [],
@@ -6630,20 +6630,22 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Daniele Ercoli"
+            "Emilio Polito"
           ],
           "teacherKeys": [
-            "ercoli"
+            "polito"
           ],
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
             "33f7f561-82e6-494f-a70c-9ebd9899912d"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Daniele Ercoli"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -6656,10 +6658,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Francesca Dasti"
+            "Alessandra Serra"
           ],
           "teacherKeys": [
-            "dasti"
+            "serra"
           ],
           "room": "3LSA",
           "notes": null,
@@ -6667,10 +6669,12 @@
             "c109c9c3-6057-46fb-b4fa-d1614e962f01",
             "3181ff41-f9fd-407f-aba7-0ce1f69c884c"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Francesca Dasti"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -6710,20 +6714,22 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Gualtiero Giovanazzi"
+            "Claudia Vecchiato"
           ],
           "teacherKeys": [
-            "giovanazzi"
+            "vecchiato"
           ],
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
             "1f44a111-5ce4-466a-a296-6f928624add2"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Gualtiero Giovanazzi"
+          ],
           "isFirstOfDay": true
         },
         {
@@ -6736,20 +6742,22 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Claudia Vecchiato"
+            "Gualtiero Giovanazzi"
           ],
           "teacherKeys": [
-            "vecchiato"
+            "giovanazzi"
           ],
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
             "8f95df26-dc4f-4e36-9129-d565ca2311c1"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Claudia Vecchiato"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -6899,10 +6907,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Kevin Delugan"
+            "Claudia Vecchiato"
           ],
           "teacherKeys": [
-            "delugan"
+            "vecchiato"
           ],
           "room": "3LSA",
           "notes": null,
@@ -6910,10 +6918,12 @@
             "c3f10a63-61cf-4933-b11e-ca1d879ac83e",
             "52a40f52-a208-4ee0-9ea8-2889e820d185"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Kevin Delugan"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -6953,10 +6963,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Claudia Vecchiato"
+            "Paolo Cacciari"
           ],
           "teacherKeys": [
-            "vecchiato"
+            "cacciari"
           ],
           "room": "3LSA",
           "notes": "Verifica scritta",
@@ -6966,8 +6976,10 @@
           ],
           "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Claudia Vecchiato"
+          ],
           "isFirstOfDay": true
         },
         {
@@ -7337,6 +7349,6 @@
   },
   "lastNotification": {
     "date": "2026-12-11",
-    "kind": "none"
+    "kind": "changes"
   }
 }
