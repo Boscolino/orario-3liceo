@@ -279,10 +279,10 @@
     "fetchedAt": "2026-11-25T05:01:04.781Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-14/classi/3liceo?giorno=2026-12-14&scuola=media": {
-    "fetchedAt": "2026-12-13T05:01:00.782Z"
+    "fetchedAt": "2026-12-14T05:01:01.143Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-21/classi/3liceo?giorno=2026-12-21&scuola=media": {
-    "fetchedAt": "2026-12-13T05:01:02.671Z"
+    "fetchedAt": "2026-12-14T05:01:03.655Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/2c1122b1-6511-47b4-bfa3-60e18b1a4e01/json?class=3liceo": {
     "fetchedAt": "2026-11-25T05:01:02.697Z"
@@ -306,13 +306,13 @@
     "fetchedAt": "2026-12-01T07:31:29.205Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-04/classi/3liceo?giorno=2027-01-04&scuola=media": {
-    "fetchedAt": "2026-12-13T05:01:04.209Z"
+    "fetchedAt": "2026-12-14T05:01:05.397Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-11/classi/3liceo?giorno=2027-01-11&scuola=media": {
-    "fetchedAt": "2026-12-13T05:01:04.335Z"
+    "fetchedAt": "2026-12-14T05:01:05.572Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-18/classi/3liceo?giorno=2027-01-18&scuola=media": {
-    "fetchedAt": "2026-12-13T05:01:04.459Z"
+    "fetchedAt": "2026-12-14T05:01:05.741Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/d91dda3e-82dc-4017-be0f-666a22f7e42c/json?class=3liceo": {
     "fetchedAt": "2026-11-29T05:01:10.505Z"
@@ -330,7 +330,7 @@
     "fetchedAt": "2026-12-04T05:07:39.427Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/c2054b4b-40df-4a1d-9e84-74edff699ba6/json?class=3liceo": {
-    "fetchedAt": "2026-12-13T05:01:04.092Z"
+    "fetchedAt": "2026-12-14T05:01:05.210Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/d4c473ad-284c-4689-8801-e668f500d55e/json?class=3liceo": {
     "fetchedAt": "2026-12-06T05:01:03.643Z"
@@ -345,6 +345,6 @@
     "fetchedAt": "2026-12-13T05:01:00.034Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/9c226c23-a416-48f9-a24c-d2d200d592af/json?class=3liceo": {
-    "fetchedAt": "2026-12-13T05:01:02.265Z"
+    "fetchedAt": "2026-12-14T05:01:02.714Z"
   }
 }
