@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-15T05:01:15.071Z",
+  "updatedAt": "2026-12-15T15:08:21.083Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6476,9 +6476,9 @@
     "2026-12-14": {
       "weekStart": "2026-12-14",
       "publication": {
-        "id": "56b1b0e0-8c03-458d-b91c-b49c7af521d4",
-        "version": 11,
-        "publishedAt": "2026-12-14T17:03:55.176Z",
+        "id": "07d4c6f2-c996-43cc-bc5d-b0d64e60f77f",
+        "version": 12,
+        "publishedAt": "2026-12-15T07:09:48.861Z",
         "weekStart": "2026-12-14"
       },
       "lessons": [
