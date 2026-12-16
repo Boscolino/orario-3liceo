@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-16T05:01:06.333Z",
+  "updatedAt": "2026-12-16T07:24:24.470Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6476,9 +6476,9 @@
     "2026-12-14": {
       "weekStart": "2026-12-14",
       "publication": {
-        "id": "07d4c6f2-c996-43cc-bc5d-b0d64e60f77f",
-        "version": 12,
-        "publishedAt": "2026-12-15T07:09:48.861Z",
+        "id": "927b15ae-d5c8-469e-b95d-5cb61702fa50",
+        "version": 13,
+        "publishedAt": "2026-12-16T06:44:34.401Z",
         "weekStart": "2026-12-14"
       },
       "lessons": [
@@ -6714,10 +6714,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Claudia Vecchiato"
+            "Kevin Delugan"
           ],
           "teacherKeys": [
-            "vecchiato"
+            "delugan"
           ],
           "room": "3LSA",
           "notes": null,
@@ -6725,7 +6725,7 @@
             "1f44a111-5ce4-466a-a296-6f928624add2"
           ],
           "baselineStatus": "modified",
-          "isVariation": false,
+          "isVariation": true,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Gualtiero Giovanazzi"
@@ -7349,6 +7349,6 @@
   },
   "lastNotification": {
     "date": "2026-12-16",
-    "kind": "none"
+    "kind": "changes"
   }
 }
