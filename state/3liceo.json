@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-16T07:24:24.470Z",
+  "updatedAt": "2026-12-17T05:01:23.605Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6476,9 +6476,9 @@
     "2026-12-14": {
       "weekStart": "2026-12-14",
       "publication": {
-        "id": "927b15ae-d5c8-469e-b95d-5cb61702fa50",
-        "version": 13,
-        "publishedAt": "2026-12-16T06:44:34.401Z",
+        "id": "b0a73ae6-679c-4aa4-9871-a2d9c2bc600b",
+        "version": 16,
+        "publishedAt": "2026-12-16T17:32:35.261Z",
         "weekStart": "2026-12-14"
       },
       "lessons": [
@@ -6725,7 +6725,7 @@
             "1f44a111-5ce4-466a-a296-6f928624add2"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Gualtiero Giovanazzi"
@@ -6907,10 +6907,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Claudia Vecchiato"
+            "Berardino Fulvi"
           ],
           "teacherKeys": [
-            "vecchiato"
+            "fulvi"
           ],
           "room": "3LSA",
           "notes": null,
@@ -6963,10 +6963,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Paolo Cacciari"
+            "Francesco Carraro"
           ],
           "teacherKeys": [
-            "cacciari"
+            "carraro"
           ],
           "room": "3LSA",
           "notes": "Verifica scritta",
@@ -6976,10 +6976,8 @@
           ],
           "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": true,
-          "replacedTeachers": [
-            "Claudia Vecchiato"
-          ],
+          "hasSubstitution": false,
+          "replacedTeachers": [],
           "isFirstOfDay": true
         },
         {
@@ -6992,10 +6990,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Paolo Cacciari"
+            "Francesco Carraro"
           ],
           "teacherKeys": [
-            "cacciari"
+            "carraro"
           ],
           "room": "3LSA",
           "notes": null,
@@ -7003,10 +7001,12 @@
             "390b1181-47cd-4bc6-9033-abe3727d98a7",
             "4affa554-5899-4430-8f67-67d9b9df3c64"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "baselineStatus": "modified",
+          "isVariation": true,
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Paolo Cacciari"
+          ],
           "isFirstOfDay": false
         },
         {
@@ -7019,10 +7019,10 @@
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
-            "Francesco Carraro"
+            "Paolo Cacciari"
           ],
           "teacherKeys": [
-            "carraro"
+            "cacciari"
           ],
           "room": "3LSA",
           "notes": null,
@@ -7030,10 +7030,12 @@
             "490ea907-7428-4a8c-b0cd-18950817c9f5",
             "6648259f-b4b7-4de7-bdbb-e397d3dbfad5"
           ],
-          "baselineStatus": "base",
-          "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
+          "baselineStatus": "modified",
+          "isVariation": true,
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Francesco Carraro"
+          ],
           "isFirstOfDay": false
         }
       ]
@@ -7348,7 +7350,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "kind": "changes"
   }
 }
