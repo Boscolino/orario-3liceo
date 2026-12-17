@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-17T05:01:23.605Z",
+  "updatedAt": "2026-12-17T10:54:28.629Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -6476,9 +6476,9 @@
     "2026-12-14": {
       "weekStart": "2026-12-14",
       "publication": {
-        "id": "b0a73ae6-679c-4aa4-9871-a2d9c2bc600b",
-        "version": 16,
-        "publishedAt": "2026-12-16T17:32:35.261Z",
+        "id": "ba594bd0-bb3e-44af-9f13-e41eaf2c728c",
+        "version": 17,
+        "publishedAt": "2026-12-17T06:53:28.825Z",
         "weekStart": "2026-12-14"
       },
       "lessons": [
@@ -7002,7 +7002,7 @@
             "4affa554-5899-4430-8f67-67d9b9df3c64"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Paolo Cacciari"
@@ -7031,7 +7031,7 @@
             "6648259f-b4b7-4de7-bdbb-e397d3dbfad5"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Francesco Carraro"
