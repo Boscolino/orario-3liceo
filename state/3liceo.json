@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-18T10:28:14.021Z",
+  "updatedAt": "2026-12-18T20:47:02.122Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -7043,9 +7043,9 @@
     "2026-12-21": {
       "weekStart": "2026-12-21",
       "publication": {
-        "id": "c2054b4b-40df-4a1d-9e84-74edff699ba6",
-        "version": 3,
-        "publishedAt": "2026-12-01T14:12:15.656Z",
+        "id": "1b5a0ab0-77d5-4c4a-a9b6-2348d5ee99b6",
+        "version": 5,
+        "publishedAt": "2026-12-18T14:21:27.844Z",
         "weekStart": "2026-12-21"
       },
       "lessons": [
@@ -7165,9 +7165,9 @@
           "uid": "4d397409-796c-485a-8417-03d66d88809d",
           "date": "2026-12-22",
           "startMinute": 490,
-          "endMinute": 540,
+          "endMinute": 590,
           "start": "08:10",
-          "end": "09:00",
+          "end": "09:50",
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
@@ -7179,39 +7179,16 @@
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
-            "4d397409-796c-485a-8417-03d66d88809d"
-          ],
-          "baselineStatus": "base",
-          "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
-          "isFirstOfDay": true
-        },
-        {
-          "uid": "0e01fb85-2413-4117-876d-a5d434a1b298",
-          "date": "2026-12-22",
-          "startMinute": 540,
-          "endMinute": 590,
-          "start": "09:00",
-          "end": "09:50",
-          "title": "Lezione",
-          "activityType": "lesson",
-          "teachers": [
-            "Daniele Ercoli"
-          ],
-          "teacherKeys": [
-            "ercoli"
-          ],
-          "room": "3LSA",
-          "notes": null,
-          "occurrenceIds": [
+            "4d397409-796c-485a-8417-03d66d88809d",
             "0e01fb85-2413-4117-876d-a5d434a1b298"
           ],
-          "baselineStatus": "base",
+          "baselineStatus": "modified",
           "isVariation": false,
-          "hasSubstitution": false,
-          "replacedTeachers": [],
-          "isFirstOfDay": false
+          "hasSubstitution": true,
+          "replacedTeachers": [
+            "Daniele Ercoli"
+          ],
+          "isFirstOfDay": true
         },
         {
           "uid": "61b81ff9-85a6-4cf5-a163-97745103311d",
@@ -7341,7 +7318,7 @@
             "4e538b9c-c91c-43e5-99e0-cf8677413697"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": false,
           "replacedTeachers": [],
           "isFirstOfDay": false
@@ -7351,6 +7328,6 @@
   },
   "lastNotification": {
     "date": "2026-12-18",
-    "kind": "none"
+    "kind": "changes"
   }
 }
