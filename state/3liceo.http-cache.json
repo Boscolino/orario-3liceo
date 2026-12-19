@@ -279,10 +279,10 @@
     "fetchedAt": "2026-11-25T05:01:04.781Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-14/classi/3liceo?giorno=2026-12-14&scuola=media": {
-    "fetchedAt": "2026-12-18T20:46:57.266Z"
+    "fetchedAt": "2026-12-19T05:01:03.673Z"
   },
   "https://orario.rainerum.delugan.net/orario/2026-12-21/classi/3liceo?giorno=2026-12-21&scuola=media": {
-    "fetchedAt": "2026-12-18T20:46:59.753Z"
+    "fetchedAt": "2026-12-19T05:01:05.910Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/2c1122b1-6511-47b4-bfa3-60e18b1a4e01/json?class=3liceo": {
     "fetchedAt": "2026-11-25T05:01:02.697Z"
@@ -306,13 +306,13 @@
     "fetchedAt": "2026-12-01T07:31:29.205Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-04/classi/3liceo?giorno=2027-01-04&scuola=media": {
-    "fetchedAt": "2026-12-18T20:47:01.494Z"
+    "fetchedAt": "2026-12-19T05:01:07.473Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-11/classi/3liceo?giorno=2027-01-11&scuola=media": {
-    "fetchedAt": "2026-12-18T20:47:01.666Z"
+    "fetchedAt": "2026-12-19T05:01:07.594Z"
   },
   "https://orario.rainerum.delugan.net/orario/2027-01-18/classi/3liceo?giorno=2027-01-18&scuola=media": {
-    "fetchedAt": "2026-12-18T20:47:01.838Z"
+    "fetchedAt": "2026-12-19T05:01:07.711Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/d91dda3e-82dc-4017-be0f-666a22f7e42c/json?class=3liceo": {
     "fetchedAt": "2026-11-29T05:01:10.505Z"
@@ -360,9 +360,9 @@
     "fetchedAt": "2026-12-17T05:01:20.313Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/ba594bd0-bb3e-44af-9f13-e41eaf2c728c/json?class=3liceo": {
-    "fetchedAt": "2026-12-18T20:46:58.880Z"
+    "fetchedAt": "2026-12-19T05:01:05.185Z"
   },
   "https://orario.rainerum.delugan.net/api/publications/1b5a0ab0-77d5-4c4a-a9b6-2348d5ee99b6/json?class=3liceo": {
-    "fetchedAt": "2026-12-18T20:47:01.319Z"
+    "fetchedAt": "2026-12-19T05:01:07.349Z"
   }
 }
