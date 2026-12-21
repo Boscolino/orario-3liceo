@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-21T05:01:05.092Z",
+  "updatedAt": "2026-12-21T11:42:19.274Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -7043,9 +7043,9 @@
     "2026-12-21": {
       "weekStart": "2026-12-21",
       "publication": {
-        "id": "8c77373f-b94a-4642-9f57-f4903ae38fab",
-        "version": 6,
-        "publishedAt": "2026-12-20T11:33:33.657Z",
+        "id": "ae355bfc-1b55-45b0-98da-95c27a515fcc",
+        "version": 7,
+        "publishedAt": "2026-12-21T10:26:44.756Z",
         "weekStart": "2026-12-21"
       },
       "lessons": [
@@ -7239,7 +7239,7 @@
             "57872e77-f98b-468d-8885-591abe51a19d"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Claudia Vecchiato"
@@ -7268,7 +7268,7 @@
             "c4b06ce4-5bc0-4d9c-b6e8-9d59d9e84c85"
           ],
           "baselineStatus": "modified",
-          "isVariation": true,
+          "isVariation": false,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Claudia Vecchiato"
