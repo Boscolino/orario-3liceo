@@ -1,6 +1,6 @@
 {
   "classSlug": "3liceo",
-  "updatedAt": "2026-12-22T11:24:56.799Z",
+  "updatedAt": "2026-12-23T05:01:05.201Z",
   "weeks": {
     "2026-09-14": {
       "weekStart": "2026-09-14",
@@ -7043,9 +7043,9 @@
     "2026-12-21": {
       "weekStart": "2026-12-21",
       "publication": {
-        "id": "ae355bfc-1b55-45b0-98da-95c27a515fcc",
-        "version": 7,
-        "publishedAt": "2026-12-21T10:26:44.756Z",
+        "id": "e636b754-1829-4114-a8f0-61c03373c3f5",
+        "version": 8,
+        "publishedAt": "2026-12-22T17:43:08.947Z",
         "weekStart": "2026-12-21"
       },
       "lessons": [
@@ -7250,9 +7250,9 @@
           "uid": "021f4aea-499e-4a5e-84dd-4ebbab99e988",
           "date": "2026-12-23",
           "startMinute": 490,
-          "endMinute": 590,
+          "endMinute": 540,
           "start": "08:10",
-          "end": "09:50",
+          "end": "09:00",
           "title": "Lezione",
           "activityType": "lesson",
           "teachers": [
@@ -7264,16 +7264,41 @@
           "room": "3LSA",
           "notes": null,
           "occurrenceIds": [
-            "021f4aea-499e-4a5e-84dd-4ebbab99e988",
+            "021f4aea-499e-4a5e-84dd-4ebbab99e988"
+          ],
+          "baselineStatus": "base",
+          "isVariation": false,
+          "hasSubstitution": false,
+          "replacedTeachers": [],
+          "isFirstOfDay": true
+        },
+        {
+          "uid": "c4b06ce4-5bc0-4d9c-b6e8-9d59d9e84c85",
+          "date": "2026-12-23",
+          "startMinute": 540,
+          "endMinute": 590,
+          "start": "09:00",
+          "end": "09:50",
+          "title": "Lezione",
+          "activityType": "lesson",
+          "teachers": [
+            "Kevin Delugan"
+          ],
+          "teacherKeys": [
+            "delugan"
+          ],
+          "room": "3LSA",
+          "notes": null,
+          "occurrenceIds": [
             "c4b06ce4-5bc0-4d9c-b6e8-9d59d9e84c85"
           ],
           "baselineStatus": "modified",
-          "isVariation": false,
+          "isVariation": true,
           "hasSubstitution": true,
           "replacedTeachers": [
             "Claudia Vecchiato"
           ],
-          "isFirstOfDay": true
+          "isFirstOfDay": false
         },
         {
           "uid": "a7a01b32-cdea-41a1-befd-056619a43a66",
@@ -7306,7 +7331,7 @@
     }
   },
   "lastNotification": {
-    "date": "2026-12-22",
-    "kind": "none"
+    "date": "2026-12-23",
+    "kind": "changes"
   }
 }
